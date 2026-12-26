@@ -1,0 +1,29 @@
+{
+  "version": "v1.0",
+  "game": "Mobile Suit Gundam - Perfect One Year War (Japan) SLPS-00920",
+  "patches": [
+    {
+      "source_name": "Mobile Suit Gundam - Perfect One Year War (Japan) (Track 1).bin",
+      "result_name": "Mobile Suit Gundam - Perfect One Year War (Korean) (Track 1).bin",
+      "xdelta": "Gundam_Perfect_One_Year_War_PS1_KO_v1.0.xdelta",
+      "xdelta_hash": {
+        "size": 171806650,
+        "md5": "2ed4a695fbb01edc87e294a4dbf45132",
+        "sha1": "e5ef1c6ffa379718e8bd2eaac88adfa8657219ea",
+        "sha256": "ab382b460fd857a595e87eeb8223836febb9de5692af6f870facc2da9280ffa1"
+      },
+      "source": {
+        "size": 745195920,
+        "md5": "d3aafa84c379ac5032c47e0fc3dae866",
+        "sha1": "06c7b9f9a2df375329f1ae011f298f9df4e82207",
+        "sha256": "aa6423b1b9472f1ecd1e409f3f99be18215896a1055370812847afbab24e31c4"
+      },
+      "result": {
+        "size": 745976784,
+        "md5": "0ac9e285a564946de1d21a1f2c409db3",
+        "sha1": "be3559c88c8ef03b62c7f02b830acc920e176de6",
+        "sha256": "6a52a50b8850779f70207e1607c3b53f5746ef0125ee09078d81fcd0abd9f22a"
+      }
+    }
+  ]
+}
